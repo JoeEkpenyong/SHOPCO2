@@ -1,4 +1,3 @@
-
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Header from "./components/Header.jsx";
@@ -19,6 +18,7 @@ function App() {
         <Route path="/shop" element={<Category />} />
         <Route path="/product/:id" element={<ProductDetail />} />
         <Route path="/cart" element={<Cart />} />
+        <Route path="*" element={<Homepage />} />
       </Routes>
 
       <Footer />
