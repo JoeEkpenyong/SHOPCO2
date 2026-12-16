@@ -23,26 +23,16 @@ function Footer() {
             </p>
             <div className="mt-6 flex items-center gap-3">
               <SocialIcon label="X">
-                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true">
-                  <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.4L5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.4 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z" />
-                </svg>
+                <img src="/assets/vectors/Vector (5).svg" alt="" aria-hidden="true" className="h-4 w-4" />
               </SocialIcon>
               <SocialIcon label="Facebook">
-                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true">
-                  <path d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.7 1.8-1.7h1.9V2.5c-.9-.1-1.8-.2-2.8-.2-2.8 0-4.7 1.7-4.7 4.9v2.3H6.6V13h3.1v9h3.8Z" />
-                </svg>
+                <img src="/assets/vectors/Vector (16).svg" alt="" aria-hidden="true" className="h-4 w-4 brightness-0" />
               </SocialIcon>
               <SocialIcon label="Instagram">
-                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-                  <rect x="3" y="3" width="18" height="18" rx="5" />
-                  <circle cx="12" cy="12" r="4" />
-                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                </svg>
+                <img src="/assets/vectors/logo-instagram 1.svg" alt="" aria-hidden="true" className="h-4 w-4" />
               </SocialIcon>
               <SocialIcon label="GitHub">
-                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true">
-                  <path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.3.8-.6v-2.1c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.7 2.2 3.7 1.6.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.2-5.1-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3.1 1.1a10.7 10.7 0 0 1 5.6 0c2.1-1.4 3.1-1.1 3.1-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.3.8 1 .8 2v3c0 .3.2.7.8.6A11.1 11.1 0 0 0 12 .9Z" />
-                </svg>
+                <img src="/assets/vectors/Vector (148).svg" alt="" aria-hidden="true" className="h-4 w-4" />
               </SocialIcon>
             </div>
           </div>
@@ -91,14 +81,14 @@ function Footer() {
         <div className="mt-12 flex flex-col items-center justify-between gap-5 border-t border-black/10 pt-6 text-center sm:mt-14 sm:flex-row sm:text-left">
           <p className="text-xs text-black/60">SHOP.CO © 2000-2026, All Rights Reserved</p>
           <div className="flex flex-wrap items-center justify-center gap-2" aria-label="Accepted payment methods">
-            <span className="flex h-8 min-w-[48px] items-center justify-center rounded-md border border-black/10 bg-white px-2 text-sm font-black italic text-[#1434cb]">VISA</span>
+            <span className="flex h-8 min-w-[48px] items-center justify-center rounded-md border border-black/10 bg-white px-2"><img src="/assets/vectors/Visa.svg" alt="Visa" className="h-3 w-auto" /></span>
             <span className="flex h-8 min-w-[48px] items-center justify-center rounded-md border border-black/10 bg-white px-2">
               <span className="-mr-1 h-4 w-4 rounded-full bg-[#eb001b]" />
               <span className="h-4 w-4 rounded-full bg-[#f79e1b]/90" />
             </span>
             <span className="flex h-8 min-w-[58px] items-center justify-center rounded-md border border-black/10 bg-white px-2 text-xs font-bold italic text-[#003087]">PayPal</span>
             <span className="flex h-8 min-w-[58px] items-center justify-center rounded-md border border-black/10 bg-white px-2 text-xs font-semibold">Pay</span>
-            <span className="flex h-8 min-w-[62px] items-center justify-center rounded-md border border-black/10 bg-white px-2 text-xs font-semibold"><span className="mr-1 text-base font-bold text-[#4285f4]">G</span>Pay</span>
+            <span className="flex h-8 min-w-[62px] items-center justify-center rounded-md border border-black/10 bg-white px-2"><img src="/assets/vectors/G Pay.svg" alt="Google Pay" className="h-3 w-auto" /></span>
           </div>
         </div>
       </div>
