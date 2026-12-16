@@ -34,3 +34,9 @@ h2,
   -webkit-text-stroke: 0.35px currentColor;
   letter-spacing: -0.015em;
 }
+
+/* Keep small interface text regular-weight throughout the storefront. */
+.text-xs,
+.text-sm {
+  font-weight: 400 !important;
+}
