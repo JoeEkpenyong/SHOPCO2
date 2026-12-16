@@ -1,3 +1,16 @@
+import heroImage from "../images/Homepage.jpg";
+import arrivalOne from "../images/image 7.png";
+import arrivalTwo from "../images/image 8.png";
+import arrivalThree from "../images/image 9.png";
+import arrivalFour from "../images/image 10.png";
+import sellingOne from "../images/image 7-1.png";
+import sellingTwo from "../images/image 8-1.png";
+import sellingThree from "../images/image 9-1.png";
+import sellingFour from "../images/image 10-1.png";
+import casualImage from "../images/image 11.png";
+import formalImage from "../images/image 12.png";
+import partyImage from "../images/image 13.png";
+import gymImage from "../images/image 14.png";
 import { Link } from "react-router-dom";
 import ProductCard from "../components/ProductCard";
 
@@ -6,25 +19,25 @@ const newArrivals = [
     id: 1,
     name: "T-shirt with Tape Details",
     price: 120, rating: 4.5, reviews: 120,
-    image: "/src/images/image 7.png",
+    image: arrivalOne,
   },
   {
     id: 2,
     name: "Skinny Fit Jeans",
     price: 240, originalPrice: 260, discount: 20, rating: 3.5, reviews: 65,
-    image: "/src/images/image 8.png",
+    image: arrivalTwo,
   },
   {
     id: 3,
     name: "Checkered Shirt",
     price: 180, rating: 4.5, reviews: 48,
-    image: "/src/images/image 9.png",
+    image: arrivalThree,
   },
   {
     id: 4,
     name: "Sleeve Striped T-shirt",
     price: 130, originalPrice: 160, discount: 30, rating: 4.5, reviews: 55,
-    image: "/src/images/image 10.png",
+    image: arrivalFour,
   },
 ];
 
@@ -33,47 +46,47 @@ const topSelling = [
     id: 5,
     name: "Vertical Striped Shirt",
     price: 212, originalPrice: 232, discount: 20, rating: 5.0, reviews: 45,
-    image: "/src/images/image 7-1.png",
+    image: sellingOne,
   },
   {
     id: 6,
     name: "Courage Graphic T-shirt",
     price: 145, rating: 4.0, reviews: 32,
-    image: "/src/images/image 8-1.png",
+    image: sellingTwo,
   },
   {
     id: 7,
     name: "Loose Fit Bermuda Shorts",
     price: 80, rating: 3.5, reviews: 21,
-    image: "/src/images/image 9-1.png",
+    image: sellingThree,
   },
   {
     id: 8,
     name: "Faded Skinny Jeans",
     price: 210, rating: 4.5, reviews: 37,
-    image: "/src/images/image 10-1.png",
+    image: sellingFour,
   },
 ];
 
 const dressStyles = [
   {
     name: "Casual",
-    image: "/src/images/image 11.png",
+    image: casualImage,
     className: "md:col-span-1",
   },
   {
     name: "Formal",
-    image: "/src/images/image 12.png",
+    image: formalImage,
     className: "md:col-span-2",
   },
   {
     name: "Party",
-    image: "/src/images/image 13.png",
+    image: partyImage,
     className: "md:col-span-2",
   },
   {
     name: "Gym",
-    image: "/src/images/image 14.png",
+    image: gymImage,
     className: "md:col-span-1",
   },
 ];
@@ -163,7 +176,7 @@ function Homepage() {
 
           <div className="relative flex min-h-[360px] items-end justify-center sm:min-h-[520px]">
             <img
-              src="/src/images/Homepage.jpg"
+              src=heroImage
               alt="SHOP.CO homepage fashion hero"
               className="h-[360px] w-full max-w-xl object-cover object-center sm:h-[520px]"
             />
