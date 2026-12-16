@@ -39,3 +39,25 @@ h2,
 .text-sm {
   font-weight: 400 !important;
 }
+
+
+/* Keyboard accessibility and motion preferences */
+:focus-visible {
+  outline: 3px solid #4F4631;
+  outline-offset: 3px;
+}
+
+html {
+  scroll-padding-top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
