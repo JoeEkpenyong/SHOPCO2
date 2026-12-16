@@ -63,7 +63,7 @@ function Category() {
   };
 
   return (
-    <main className="mx-auto max-w-[1240px] px-4 pb-24 pt-6 sm:px-6 lg:px-0 lg:pt-8">
+    <main id="main-content" className="mx-auto max-w-[1240px] px-4 pb-24 pt-6 sm:px-6 lg:px-0 lg:pt-8">
       <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-sm text-black/50">
         <a href="/" className="hover:text-black">Home</a>
         <span>/</span><a href="/shop" className="hover:text-black">Casual</a>
@@ -77,7 +77,7 @@ function Category() {
           </div>
 
           <div className="border-t border-black/10 py-5">
-            {categories.map((item) => <button key={item} onClick={() => toggle(item, selectedCategories, setSelectedCategories)} className="mb-4 flex w-full items-center justify-between text-left text-sm text-black/60 last:mb-0">{item}<span className={selectedCategories.includes(item) ? "font-bold text-black" : "text-2xl leading-4 text-black/30"}>{selectedCategories.includes(item) ? "✓" : "›"}</span></button>)}
+            {categories.map((item) => <button key={item} type="button" aria-pressed={selectedCategories.includes(item)} onClick={() => toggle(item, selectedCategories, setSelectedCategories)} className="mb-4 flex w-full items-center justify-between text-left text-sm text-black/60 last:mb-0">{item}<span className={selectedCategories.includes(item) ? "font-bold text-black" : "text-2xl leading-4 text-black/30"}>{selectedCategories.includes(item) ? "✓" : "›"}</span></button>)}
           </div>
 
           <div className="border-t border-black/10 py-5">
@@ -96,14 +96,14 @@ function Category() {
           <div className="border-t border-black/10 py-5">
             <SectionTitle>Size</SectionTitle>
             <div className="mt-4 flex flex-wrap gap-2">
-              {sizes.map((size) => <button key={size} onClick={() => toggle(size, selectedSizes, setSelectedSizes)} className={`rounded-full px-4 py-2.5 text-xs transition-colors ${selectedSizes.includes(size) ? "bg-black text-white" : "bg-[#F0F0F0] text-black/60 hover:bg-black hover:text-white"}`}>{size}</button>)}
+              {sizes.map((size) => <button key={size} type="button" aria-pressed={selectedSizes.includes(size)} onClick={() => toggle(size, selectedSizes, setSelectedSizes)} className={`rounded-full px-4 py-2.5 text-xs transition-colors ${selectedSizes.includes(size) ? "bg-black text-white" : "bg-[#F0F0F0] text-black/60 hover:bg-black hover:text-white"}`}>{size}</button>)}
             </div>
           </div>
 
           <div className="border-t border-black/10 py-5">
             <SectionTitle>Dress Style</SectionTitle>
             <div className="mt-4 space-y-4">
-              {dressStyles.map((style) => <button key={style} onClick={() => toggle(style, selectedStyles, setSelectedStyles)} className={`flex w-full items-center justify-between text-sm ${selectedStyles.includes(style) ? "font-semibold text-black" : "text-black/60"}`}>{style}<span className="text-xl text-black/30">{selectedStyles.includes(style) ? "✓" : "›"}</span></button>)}
+              {dressStyles.map((style) => <button key={style} type="button" aria-pressed={selectedStyles.includes(style)} onClick={() => toggle(style, selectedStyles, setSelectedStyles)} className={`flex w-full items-center justify-between text-sm ${selectedStyles.includes(style) ? "font-semibold text-black" : "text-black/60"}`}>{style}<span className="text-xl text-black/30">{selectedStyles.includes(style) ? "✓" : "›"}</span></button>)}
             </div>
           </div>
           <button onClick={resetFilters} className="w-full rounded-full bg-black py-3.5 text-sm font-medium text-white transition-opacity hover:opacity-80">Apply Filter</button>
@@ -113,7 +113,7 @@ function Category() {
           <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
             <h1 className="font-display text-[32px] font-bold uppercase leading-none sm:text-[40px]">{category === "All" ? "Casual" : category}</h1>
             <div className="flex items-center gap-2 text-sm text-black/50">
-              <span className="hidden sm:inline">Showing {filteredProducts.length} of {products.length} Products</span>
+              <span aria-live="polite" aria-atomic="true" className="hidden sm:inline">Showing {filteredProducts.length} of {products.length} Products</span>
               <span className="sm:hidden">{filteredProducts.length} Products</span>
               <label className="flex items-center gap-1.5">Sort by:
                 <select value={sort} onChange={(event) => setSort(event.target.value)} className="max-w-[130px] bg-transparent font-medium text-black outline-none">
