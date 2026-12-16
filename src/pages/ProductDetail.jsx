@@ -126,7 +126,7 @@ const reviews = [
   },
 ];
 
-const money = (amount) => `₦${amount.toLocaleString("en-NG")}`;
+const money = (amount) => `${amount.toLocaleString("en-US")}`;
 
 function ProductDetail() {
   const { id } = useParams();
@@ -299,7 +299,7 @@ function ProductDetail() {
         <h2 className="mb-8 text-center font-display text-3xl uppercase sm:text-4xl">You Might Also Like</h2>
         <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
           {products.filter((item) => item.id !== product.id).slice(0, 4).map((item) => (
-            <ProductCard key={item.id} product={{ ...item, currency: "₦", originalPrice: item.oldPrice, discount: item.oldPrice ? Math.round((1 - item.price / item.oldPrice) * 100) : 0 }} />
+            <ProductCard key={item.id} product={{ ...item, currency: "$", originalPrice: item.oldPrice, discount: item.oldPrice ? Math.round((1 - item.price / item.oldPrice) * 100) : 0 }} />
           ))}
         </div>
       </section>
