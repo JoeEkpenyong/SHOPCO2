@@ -160,7 +160,7 @@ function ProductDetail() {
   };
 
   return (
-    <main className="mx-auto max-w-7xl px-5 pb-20 pt-6 sm:px-8">
+    <main id="main-content" className="mx-auto max-w-7xl px-5 pb-20 pt-6 sm:px-8">
       <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-2 text-sm text-black/50">
         <Link to="/" className="hover:text-black">Home</Link>
         <span>/</span>
@@ -209,7 +209,7 @@ function ProductDetail() {
             <h2 className="mb-4 text-sm text-black/60">Select Colors</h2>
             <div className="flex gap-3">
               {[{ name: "Olive", color: "#4F4631" }, { name: "Forest Green", color: "#314F4A" }, { name: "Navy", color: "#31344F" }].map((item) => (
-                <button key={item.name} type="button" title={item.name} aria-label={item.name} onClick={() => setColor(item.name)} className={`flex h-10 w-10 items-center justify-center rounded-full border border-black/10 ${color === item.name ? "ring-2 ring-black ring-offset-2" : ""}`} style={{ backgroundColor: item.color }}>
+                <button key={item.name} type="button" title={item.name} aria-label={item.name} aria-pressed={color === item.name} onClick={() => setColor(item.name)} className={`flex h-10 w-10 items-center justify-center rounded-full border border-black/10 ${color === item.name ? "ring-2 ring-black ring-offset-2" : ""}`} style={{ backgroundColor: item.color }}>
                   {color === item.name && <span className={item.name === "White" ? "text-black" : "text-white"}>✓</span>}
                 </button>
               ))}
@@ -220,7 +220,7 @@ function ProductDetail() {
             <h2 className="mb-4 text-sm text-black/60">Choose Size</h2>
             <div className="flex flex-wrap gap-2">
               {["Small", "Medium", "Large", "X-Large"].map((item) => (
-                <button key={item} type="button" onClick={() => setSize(item)} className={`rounded-full px-5 py-3 text-sm transition ${size === item ? "bg-black text-white" : "bg-[#f0f0f0] text-black/60 hover:bg-[#e5e5e5]"}`}>{item}</button>
+                <button key={item} type="button" aria-pressed={size === item} onClick={() => setSize(item)} className={`rounded-full px-5 py-3 text-sm transition ${size === item ? "bg-black text-white" : "bg-[#f0f0f0] text-black/60 hover:bg-[#e5e5e5]"}`}>{item}</button>
               ))}
             </div>
           </div>
@@ -228,7 +228,7 @@ function ProductDetail() {
           <div className="mt-6 flex gap-3">
             <div className="flex h-14 shrink-0 items-center rounded-full bg-[#f0f0f0] px-4">
               <button type="button" aria-label="Decrease quantity" onClick={() => setQuantity((value) => Math.max(1, value - 1))} className="px-2 text-2xl">−</button>
-              <span className="min-w-8 text-center text-sm font-medium">{quantity}</span>
+              <output aria-live="polite" aria-label="Selected quantity" className="min-w-8 text-center text-sm font-medium">{quantity}</output>
               <button type="button" aria-label="Increase quantity" onClick={() => setQuantity((value) => value + 1)} className="px-2 text-2xl">+</button>
             </div>
             <button type="button" onClick={addToCart} className="h-14 flex-1 rounded-full bg-black px-5 text-sm font-semibold text-white transition hover:bg-black/80">
@@ -240,24 +240,24 @@ function ProductDetail() {
       </section>
 
       <section className="mt-16 sm:mt-24">
-        <div className="grid grid-cols-3 border-b border-black/10 text-center">
+        <div role="tablist" aria-label="Product information" className="grid grid-cols-3 border-b border-black/10 text-center">
           {[
             { id: "details", label: "Product Details" },
             { id: "reviews", label: "Rating & Reviews" },
             { id: "faqs", label: "FAQs" },
           ].map((tab) => (
-            <button key={tab.id} type="button" onClick={() => setActiveTab(tab.id)} className={`border-b-2 px-1 py-4 text-sm sm:text-base ${activeTab === tab.id ? "border-black font-medium text-black" : "border-transparent text-black/50"}`}>{tab.label}</button>
+            <button key={tab.id} id={`tab-${tab.id}`} role="tab" aria-selected={activeTab === tab.id} aria-controls={`panel-${tab.id}`} tabIndex={activeTab === tab.id ? 0 : -1} type="button" onClick={() => setActiveTab(tab.id)} className={`border-b-2 px-1 py-4 text-sm sm:text-base ${activeTab === tab.id ? "border-black font-medium text-black" : "border-transparent text-black/50"}`}>{tab.label}</button>
           ))}
         </div>
 
         {activeTab === "details" && (
-          <div className="py-8">
+          <div id="panel-details" role="tabpanel" aria-labelledby="tab-details" tabIndex={0} className="py-8">
             <h2 className="text-xl font-bold">Product details</h2>
             <p className="mt-3 max-w-3xl text-sm leading-7 text-black/60">{product.description} Designed to be a versatile addition to your wardrobe.</p>
           </div>
         )}
         {activeTab === "reviews" && (
-          <div className="py-7">
+          <div id="panel-reviews" role="tabpanel" aria-labelledby="tab-reviews" tabIndex={0} className="py-7">
             <div className="mb-6 flex items-center justify-between gap-4">
               <h2 className="text-xl font-bold">All Reviews <span className="text-sm font-normal text-black/40">({product.reviews})</span></h2>
               <span className="text-xs text-black/50 sm:text-sm">Latest <span className="ml-1">⌄</span></span>
@@ -287,7 +287,7 @@ function ProductDetail() {
           </div>
         )}
         {activeTab === "faqs" && (
-          <div className="space-y-4 py-8">
+          <div id="panel-faqs" role="tabpanel" aria-labelledby="tab-faqs" tabIndex={0} className="space-y-4 py-8">
             <details className="border-b border-black/10 pb-4"><summary className="cursor-pointer font-semibold">How do I choose the right size?</summary><p className="mt-3 text-sm leading-6 text-black/60">Use the size options above and choose the fit you normally wear. If you are between sizes, consider choosing the larger size.</p></details>
             <details className="border-b border-black/10 pb-4"><summary className="cursor-pointer font-semibold">Can I return this item?</summary><p className="mt-3 text-sm leading-6 text-black/60">Please review the store return policy before placing your order.</p></details>
             <details className="border-b border-black/10 pb-4"><summary className="cursor-pointer font-semibold">How should I care for this item?</summary><p className="mt-3 text-sm leading-6 text-black/60">Follow the care instructions on the garment label to keep it looking its best.</p></details>
@@ -310,6 +310,7 @@ function ProductDetail() {
         </h2>
         <form className="flex flex-col gap-3" onSubmit={(event) => event.preventDefault()}>
           <label className="flex h-12 items-center gap-3 rounded-full bg-white px-4 text-black">
+            <span className="sr-only">Email address</span>
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5 shrink-0 text-black/40">
               <path d="M4 6h16v12H4z" stroke="currentColor" strokeWidth="1.6" />
               <path d="m5 7 7 6 7-6" stroke="currentColor" strokeWidth="1.6" />
