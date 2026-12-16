@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 
-const money = (amount) => `₦${amount.toLocaleString("en-NG")}`;
+const money = (amount) => `${amount.toLocaleString("en-US")}`;
 
 function Cart() {
   const [items, setItems] = useState(() => {
