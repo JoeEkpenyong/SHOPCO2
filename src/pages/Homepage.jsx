@@ -147,8 +147,8 @@ function Homepage() {
   return (
     <main className="overflow-hidden bg-white text-black">
       {/* Hero */}
-      <section className="bg-[#f2f0f1]">
-        <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 pt-12 sm:px-8 md:grid-cols-2 md:pt-16">
+      <section className="mx-auto w-full max-w-[1440px] bg-[#f2f0f1] md:h-[663px]">
+        <div className="mx-auto grid h-full max-w-7xl items-center gap-8 px-5 pt-12 sm:px-8 md:grid-cols-2 md:pt-0">
           <div className="pb-10 md:pb-16">
             <h1 className="max-w-2xl text-4xl font-black leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl">
               FIND CLOTHES THAT MATCH YOUR STYLE
@@ -180,7 +180,7 @@ function Homepage() {
             </div>
           </div>
 
-          <div className="relative flex h-[420px] w-full items-end justify-center overflow-hidden sm:h-[520px] md:h-[600px]">
+          <div className="relative flex h-[420px] w-full items-end justify-center overflow-hidden sm:h-[520px] md:h-full">
             <img
               src={heroImage}
               alt="SHOP.CO homepage fashion hero"
