@@ -9,7 +9,6 @@
   font-display: swap;
 }
 
-
 * {
   box-sizing: border-box;
 }
@@ -21,22 +20,24 @@ html {
 body {
   margin: 0;
   font-family: "Satoshi", sans-serif;
+  font-weight: 400;
   color: #000000;
   background-color: #ffffff;
 }
 
-/* Anton gives headings a bold, condensed display style close to Integral CF. */
-h1,
-h2,
-.font-display {
-  font-family: "Anton", sans-serif;
-  font-weight: 700;
-  -webkit-text-stroke: 0.35px currentColor;
-  letter-spacing: -0.015em;
+/* Sentence-case and lowercase copy always uses regular Satoshi. */
+*:not(svg):not(path):not(circle):not(line):not(polyline):not(polygon):not(rect):not(ellipse) {
+  font-family: "Satoshi", sans-serif;
+  font-weight: 400 !important;
 }
 
-/* Keep small interface text regular-weight throughout the storefront. */
-.text-xs,
-.text-sm {
-  font-weight: 400 !important;
+/* Uppercase display copy uses Anton, a free close alternative to Integral CF Bold. */
+h1,
+h2,
+.font-display,
+.uppercase {
+  font-family: "Anton", sans-serif !important;
+  font-weight: 700 !important;
+  -webkit-text-stroke: 0.35px currentColor;
+  letter-spacing: -0.015em;
 }
