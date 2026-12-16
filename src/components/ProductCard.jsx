@@ -5,11 +5,11 @@ function ProductCard({ product }) {
 
   return (
     <Link to={`/product/${product.id}`} className="block">
-      <div className="overflow-hidden rounded-2xl bg-gray-100">
+      <div className="aspect-square overflow-hidden rounded-2xl bg-[#f0f0f0] p-2 sm:p-3">
         <img
           src={product.image}
           alt={product.name}
-          className="h-72 w-full object-cover transition duration-300 hover:scale-105"
+          className="h-full w-full object-contain transition duration-300 hover:scale-105"
         />
       </div>
 
