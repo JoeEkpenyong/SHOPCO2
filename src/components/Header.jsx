@@ -41,7 +41,7 @@ function Header() {
             SHOP.CO
           </Link>
 
-          <nav className="hidden shrink-0 items-center gap-6 text-sm text-black lg:flex xl:gap-8">
+          <nav aria-label="Main navigation" className="hidden shrink-0 items-center gap-6 text-sm text-black lg:flex xl:gap-8">
             <ShopLink />
             <Link to="/shop?category=sale" className="transition-colors hover:text-gray-500">
               On Sale
@@ -61,6 +61,7 @@ function Header() {
             </svg>
             <input
               type="search"
+              aria-label="Search products"
               placeholder="Search for products..."
               className="w-full bg-transparent text-sm text-black outline-none placeholder:text-gray-500"
             />
@@ -82,7 +83,7 @@ function Header() {
           </div>
         </div>
 
-        <nav className="mx-auto mt-4 flex max-w-7xl items-center justify-center gap-6 text-sm text-black lg:hidden">
+        <nav aria-label="Mobile navigation" className="mx-auto mt-4 flex max-w-7xl items-center justify-center gap-6 text-sm text-black lg:hidden">
           <ShopLink mobile />
           <Link to="/shop?category=sale" className="hover:text-gray-500">On Sale</Link>
           <Link to="/shop?sort=newest" className="hover:text-gray-500">New Arrivals</Link>
