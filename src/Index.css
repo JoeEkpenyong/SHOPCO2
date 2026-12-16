@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap");
 @import "tailwindcss";
 
 @font-face {
@@ -25,14 +25,13 @@ body {
   background-color: #ffffff;
 }
 
-/* Anton gives headings a bold, condensed display style close to Integral CF. */
+/* Archivo Black gives headings a bold, wider display style without Anton’s condensed look. */
 h1,
 h2,
 .font-display {
-  font-family: "Anton", sans-serif;
+  font-family: "Archivo Black", sans-serif;
   font-weight: 700;
-  -webkit-text-stroke: 0.35px currentColor;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.025em;
 }
 
 /* Keep small interface text regular-weight throughout the storefront. */
