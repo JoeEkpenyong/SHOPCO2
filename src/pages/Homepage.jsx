@@ -176,7 +176,7 @@ function Homepage() {
 
           <div className="relative flex min-h-[360px] items-end justify-center sm:min-h-[520px]">
             <img
-              src=heroImage
+              src={heroImage}
               alt="SHOP.CO homepage fashion hero"
               className="h-[360px] w-full max-w-xl object-cover object-center sm:h-[520px]"
             />
