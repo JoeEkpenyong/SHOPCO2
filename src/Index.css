@@ -71,11 +71,10 @@ body {
   background-color: #ffffff;
 }
 
-/* Satoshi is used for body and interface text; Integral CF is used for display headings and the SHOP.CO wordmark. */
+/* Satoshi is used for body and interface text; Integral CF is reserved for display headings. */
 h1,
 h2,
-h3,
-.shopco-wordmark {
+h3 {
   font-family: "Integral CF", sans-serif;
 }
 
