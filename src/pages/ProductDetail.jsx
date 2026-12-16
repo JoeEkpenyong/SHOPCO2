@@ -204,7 +204,7 @@ function ProductDetail() {
           <div className="border-b border-black/10 py-5">
             <h2 className="mb-4 text-sm text-black/60">Select Colors</h2>
             <div className="flex gap-3">
-              {[{ name: "Olive", color: "#4F4631" }, { name: "Black", color: "#171717" }, { name: "White", color: "#f4f4f4" }, { name: "Navy", color: "#263653" }].map((item) => (
+              {[{ name: "Olive", color: "#4F4631" }, { name: "Forest Green", color: "#314F4A" }, { name: "Navy", color: "#31344F" }].map((item) => (
                 <button key={item.name} type="button" title={item.name} aria-label={item.name} onClick={() => setColor(item.name)} className={`flex h-10 w-10 items-center justify-center rounded-full border border-black/10 ${color === item.name ? "ring-2 ring-black ring-offset-2" : ""}`} style={{ backgroundColor: item.color }}>
                   {color === item.name && <span className={item.name === "White" ? "text-black" : "text-white"}>✓</span>}
                 </button>
