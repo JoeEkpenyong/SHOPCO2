@@ -1,6 +1,14 @@
 @import "tailwindcss";
 
 @font-face {
+  font-family: "Satoshi";
+  src: url("/assets/fonts/Satoshi-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Integral CF";
   src: url("/assets/fonts/Fontspring-DEMO-integralcf-regular.otf") format("opentype");
   font-style: normal;
@@ -58,15 +66,17 @@ html {
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: "Satoshi", sans-serif;
   color: #000000;
   background-color: #ffffff;
 }
 
-/* Integral CF is used for display headings and the SHOP.CO wordmark. */
+/* Satoshi is used for body and interface text; Integral CF is used for display headings and the SHOP.CO wordmark. */
 h1,
 h2,
 h3,
 .shopco-wordmark {
   font-family: "Integral CF", sans-serif;
 }
+
+.font-display { font-family: "Integral CF", sans-serif; }
