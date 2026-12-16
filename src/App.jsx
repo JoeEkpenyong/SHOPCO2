@@ -52,7 +52,7 @@ function PageMetadata() {
     };
 
     setMeta("name", "description", page.description);
-    setMeta("name", "robots", "index, follow");
+    setMeta("name", "robots", path === "/cart" ? "noindex, nofollow" : "index, follow");
     setMeta("property", "og:type", "website");
     setMeta("property", "og:site_name", "SHOP.CO");
     setMeta("property", "og:title", page.title);
