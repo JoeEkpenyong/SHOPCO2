@@ -24,7 +24,7 @@ const newArrivals = [
     id: 4,
     name: "Sleeve Striped T-shirt",
     price: 18000,
-    image: "https://images.unsplash.com/photo-158165 подар?w=700&auto=format&fit=crop&q=85",
+    image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700&auto=format&fit=crop&q=85",
   },
 ];
 
@@ -63,7 +63,7 @@ const dressStyles = [
   },
   {
     name: "Formal",
-    image: "https://images.unsplash.com/photo-150767时?w=900&auto=format&fit=crop&q=85",
+    image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=900&auto=format&fit=crop&q=85",
     className: "md:col-span-2",
   },
   {
