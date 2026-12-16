@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import ProductCard from "../components/ProductCard";
 
@@ -136,7 +136,11 @@ function ProductDetail() {
   const [color, setColor] = useState(product.color);
   const [activeImage, setActiveImage] = useState(product.image);
   const [activeImageIndex, setActiveImageIndex] = useState(0);
-  const [activeTab, setActiveTab] = useState("reviews");
+  const [activeTab, setActiveTab] = useState("details");
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [id]);
   const [showAllReviews, setShowAllReviews] = useState(false);
   const [added, setAdded] = useState(false);
 
@@ -266,12 +270,12 @@ function ProductDetail() {
                     <span className="text-xl leading-none text-black/30">•••</span>
                   </div>
                   <div className="mt-3 flex items-center gap-2">
-                    <h3 className="font-bold">{review.name}</h3>
+                    <h3 className="font-normal">{review.name}</h3>
                     <img src="/assets/vectors/Vector (13).svg" alt="Verified customer" className="h-4 w-4" />
                   </div>
-                  <p className="mt-2 font-semibold">{review.title}</p>
+                  <p className="mt-2 font-normal">{review.title}</p>
                   <p className="mt-2 text-sm leading-6 text-black/60">“{review.body}”</p>
-                  <p className="mt-4 text-xs font-medium text-black/40">Posted on {review.date}</p>
+                  <p className="mt-4 text-xs font-normal text-black/40">Posted on {review.date}</p>
                 </article>
               ))}
             </div>
