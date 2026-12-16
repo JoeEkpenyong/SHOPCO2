@@ -8,53 +8,6 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: "Integral CF";
-  src: url("/assets/fonts/Fontspring-DEMO-integralcf-regular.otf") format("opentype");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Integral CF";
-  src: url("/assets/fonts/Fontspring-DEMO-integralcf-medium.otf") format("opentype");
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Integral CF";
-  src: url("/assets/fonts/Fontspring-DEMO-integralcf-demibold.otf") format("opentype");
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Integral CF";
-  src: url("/assets/fonts/Fontspring-DEMO-integralcf-bold.otf") format("opentype");
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Integral CF";
-  src: url("/assets/fonts/Fontspring-DEMO-integralcf-extrabold.otf") format("opentype");
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Integral CF";
-  src: url("/assets/fonts/Fontspring-DEMO-integralcf-heavy.otf") format("opentype");
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-}
 
 * {
   box-sizing: border-box;
@@ -71,11 +24,10 @@ body {
   background-color: #ffffff;
 }
 
-/* Satoshi is used for body and interface text; Integral CF is reserved for display headings. */
+/* Use the clean Satoshi font for all text, including headings and product names. */
 h1,
 h2,
-h3 {
-  font-family: "Integral CF", sans-serif;
+h3,
+.font-display {
+  font-family: "Satoshi", sans-serif;
 }
-
-.font-display { font-family: "Integral CF", sans-serif; }
