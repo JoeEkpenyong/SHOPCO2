@@ -145,7 +145,7 @@ function Homepage() {
   );
 
   return (
-    <main className="overflow-hidden bg-white text-black">
+    <main id="main-content" className="overflow-hidden bg-white text-black">
       {/* Hero */}
       <section className="bg-[#f2f0f1]">
         <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 pt-12 sm:px-8 md:grid-cols-2 md:pt-16">
