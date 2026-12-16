@@ -181,13 +181,13 @@ function Homepage() {
               className="h-full w-full object-contain object-bottom"
             />
             <img
-              src="/assets/images/Vector (4).svg"
+              src="/assets/vectors/Vector (4).svg"
               alt=""
               aria-hidden="true"
               className="pointer-events-none absolute right-3 top-8 h-12 w-12 sm:right-7 sm:top-12 sm:h-20 sm:w-20"
             />
             <img
-              src="/assets/images/Vector (4).svg"
+              src="/assets/vectors/Vector (4).svg"
               alt=""
               aria-hidden="true"
               className="pointer-events-none absolute left-3 top-1/2 h-7 w-7 -translate-y-1/2 sm:left-7 sm:h-11 sm:w-11"
@@ -198,12 +198,12 @@ function Homepage() {
 
       {/* Brand strip */}
       <section className="bg-black px-5 py-7 text-white sm:py-9">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-10 gap-y-5 sm:justify-between sm:gap-x-8">
-          <span className="text-2xl font-black tracking-tight sm:text-3xl">VERSACE</span>
-          <span className="text-2xl font-bold tracking-tight sm:text-3xl">ZARA</span>
-          <span className="text-2xl font-black italic sm:text-3xl">GUCCI</span>
-          <span className="text-xl font-bold tracking-[0.18em] sm:text-2xl">PRADA</span>
-          <span className="text-2xl font-black sm:text-3xl">Calvin Klein</span>
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-10 gap-y-6 sm:justify-between sm:gap-x-8">
+          <img src="/assets/vectors/Vector (12).svg" alt="Versace" className="h-6 w-auto max-w-[150px] object-contain sm:h-8" />
+          <img src="/assets/vectors/Vector (9).svg" alt="Zara" className="h-7 w-auto max-w-[82px] object-contain sm:h-9" />
+          <img src="/assets/vectors/Vector (10).svg" alt="Gucci" className="h-6 w-auto max-w-[130px] object-contain sm:h-8" />
+          <img src="/assets/vectors/Vector (8).svg" alt="Prada" className="h-6 w-auto max-w-[140px] object-contain sm:h-8" />
+          <img src="/assets/vectors/Vector (11).svg" alt="Calvin Klein" className="h-6 w-auto max-w-[165px] object-contain sm:h-8" />
         </div>
       </section>
 
@@ -246,7 +246,7 @@ function Homepage() {
                 <div className="text-lg tracking-[0.15em] text-amber-500" aria-label="5 out of 5 stars">★★★★★</div>
                 <div className="mt-3 flex items-center gap-2">
                   <h3 className="font-bold">{testimonial.name}</h3>
-                  <span className="flex h-5 w-5 items-center justify-center rounded-full bg-green-600 text-xs text-white">✓</span>
+                  <img src="/assets/vectors/Vector (13).svg" alt="Verified customer" className="h-5 w-5" />
                 </div>
                 <p className="mt-3 text-sm leading-7 text-black/60">“{testimonial.quote}”</p>
               </article>
@@ -267,17 +267,7 @@ function Homepage() {
               Enter your email address
             </label>
             <div className="flex h-12 items-center gap-3 rounded-full bg-white px-5">
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                className="h-5 w-5 shrink-0 text-black/40"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.7"
-              >
-                <rect x="3" y="5" width="18" height="14" rx="2.5" />
-                <path d="m4 7 8 6 8-6" />
-              </svg>
+              <img src="/assets/vectors/Vector (15).svg" alt="" aria-hidden="true" className="h-4 w-5 shrink-0" />
               <input
                 id="home-newsletter-email"
                 type="email"
