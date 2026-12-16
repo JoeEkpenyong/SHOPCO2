@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
 @import "tailwindcss";
 
 @font-face {
@@ -24,10 +25,12 @@ body {
   background-color: #ffffff;
 }
 
-/* Use the clean Satoshi font for all text, including headings and product names. */
+/* Anton gives headings a bold, condensed display style close to Integral CF. */
 h1,
 h2,
 h3,
 .font-display {
-  font-family: "Satoshi", sans-serif;
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.015em;
 }
