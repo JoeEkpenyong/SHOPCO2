@@ -174,11 +174,11 @@ function Homepage() {
             </div>
           </div>
 
-          <div className="relative flex min-h-[360px] items-end justify-center sm:min-h-[520px]">
+          <div className="relative flex h-[420px] w-full items-end justify-center overflow-hidden sm:h-[520px] md:h-[600px]">
             <img
               src={heroImage}
               alt="SHOP.CO homepage fashion hero"
-              className="h-[360px] w-full max-w-xl object-cover object-center sm:h-[520px]"
+              className="h-full w-full object-cover object-center"
             />
             <span className="pointer-events-none absolute right-2 top-8 text-5xl font-light sm:right-6 sm:top-12 sm:text-7xl">✳</span>
             <span className="pointer-events-none absolute left-2 top-1/2 text-3xl font-light sm:left-6 sm:text-5xl">✧</span>
