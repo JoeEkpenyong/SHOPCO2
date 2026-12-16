@@ -16,7 +16,7 @@ function Footer() {
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_repeat(4,minmax(0,1fr))] lg:gap-8">
           <div className="max-w-xs">
-            <a href="/" className="shopco-wordmark text-3xl font-black tracking-tight">SHOP.CO</a>
+            <a href="/" className="font-sans text-3xl font-black tracking-tight">SHOP.CO</a>
             <p className="mt-5 text-sm leading-6 text-black/60">
               We have clothes that suit your style and which you’re proud to wear.
               From women to men, find pieces that make every day feel like your own.
