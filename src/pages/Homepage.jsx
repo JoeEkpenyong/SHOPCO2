@@ -260,29 +260,42 @@ function Homepage() {
       </section>
 
       {/* Newsletter banner */}
-      <section className="px-5 pb-0 sm:px-8">
-        <div className="mx-auto grid max-w-7xl gap-7 rounded-2xl bg-black px-6 py-8 text-white sm:px-10 md:grid-cols-2 md:items-center md:px-14 md:py-10">
-          <h2 className="max-w-xl text-3xl font-black leading-tight sm:text-4xl">
+      <section className="relative z-10 px-5 pb-0 sm:px-8">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 rounded-[20px] bg-black px-6 py-8 text-white sm:px-10 sm:py-9 md:grid-cols-2 md:gap-12 md:px-16 md:py-10">
+          <h2 className="max-w-[550px] text-3xl font-black leading-[1.05] tracking-tight sm:text-4xl lg:text-[40px]">
             STAY UP TO DATE ABOUT OUR LATEST OFFERS
           </h2>
-          <div className="w-full">
-            <label htmlFor="home-newsletter-email" className="sr-only">Enter your email address</label>
-            <div className="flex flex-col gap-3 sm:flex-row">
+
+          <form className="flex w-full flex-col gap-3">
+            <label htmlFor="home-newsletter-email" className="sr-only">
+              Enter your email address
+            </label>
+            <div className="flex h-12 items-center gap-3 rounded-full bg-white px-5">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                className="h-5 w-5 shrink-0 text-black/40"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                <path d="m4 7 8 6 8-6" />
+              </svg>
               <input
                 id="home-newsletter-email"
                 type="email"
                 placeholder="Enter your email address"
-                className="min-w-0 flex-1 rounded-full bg-white px-5 py-3 text-sm text-black outline-none placeholder:text-black/40"
+                className="h-full min-w-0 flex-1 bg-transparent text-sm text-black outline-none placeholder:text-black/40"
               />
-              <button
-                type="button"
-                className="rounded-full bg-white px-7 py-3 text-sm font-semibold text-black transition hover:bg-gray-200"
-              >
-                Subscribe to Newsletter
-              </button>
             </div>
-            <p className="mt-3 text-xs text-white/60">Get updates on new arrivals and special offers.</p>
-          </div>
+            <button
+              type="submit"
+              className="h-12 w-full rounded-full bg-white px-7 text-sm font-semibold text-black transition hover:bg-gray-200"
+            >
+              Subscribe to Newsletter
+            </button>
+          </form>
         </div>
       </section>
     </main>
