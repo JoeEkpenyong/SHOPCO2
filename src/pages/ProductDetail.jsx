@@ -182,7 +182,7 @@ function ProductDetail() {
               </button>
             ))}
           </div>
-          <div className="order-1 flex aspect-square min-h-[320px] items-center justify-center overflow-hidden rounded-2xl bg-[#f0f0f0] p-4 sm:order-2 sm:min-h-[440px] sm:p-5 lg:p-6">
+          <div className="order-1 flex aspect-[0.87/1] min-h-[390px] items-center justify-center overflow-hidden rounded-2xl bg-[#f0f0f0] p-5 sm:order-2 sm:min-h-[560px] sm:p-7 lg:p-8">
             <img src={activeImage} alt={product.name} className="h-full max-h-[620px] w-full object-contain" />
           </div>
         </div>
