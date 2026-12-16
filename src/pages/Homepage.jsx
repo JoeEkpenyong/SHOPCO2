@@ -205,7 +205,7 @@ function Homepage() {
       <section className="px-5 py-14 sm:px-8 md:py-20">
         <div className="mx-auto max-w-7xl rounded-[28px] bg-[#f0f0f0] px-5 py-12 sm:px-10 md:px-16">
           <SectionHeading>BROWSE BY DRESS STYLE</SectionHeading>
-          <div className="mt-10 grid auto-rows-[190px] gap-4 sm:auto-rows-[230px] md:grid-cols-3">
+          <div className="mt-10 grid auto-rows-[190px] gap-4 sm:auto-rows-[230px] md:auto-rows-[289px] md:grid-cols-3">
             {dressStyles.map((style) => (
               <Link
                 key={style.name}
