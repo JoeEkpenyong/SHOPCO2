@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import ProductCard from "../components/ProductCard";
 
-const products = [
+export const products = [
   {
     id: 1,
     name: "Gradient Graphic T-shirt",
