@@ -1,4 +1,4 @@
-import heroImage from "../images/Homepage.jpg";
+import heroImage from "../images/b26fea69ccfd8aa5825862cdb9604a4fb4930464.jpg";
 import arrivalOne from "../images/image 7.png";
 import arrivalTwo from "../images/image 8.png";
 import arrivalThree from "../images/image 9.png";
