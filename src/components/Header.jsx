@@ -36,7 +36,7 @@ function Header() {
         <div className="mx-auto flex max-w-7xl items-center gap-6">
           <Link
             to="/"
-            className="shrink-0 text-2xl font-extrabold tracking-tight text-black sm:text-3xl"
+            className="shopco-wordmark shrink-0 text-2xl font-extrabold tracking-tight text-black sm:text-3xl"
           >
             SHOP.CO
           </Link>
