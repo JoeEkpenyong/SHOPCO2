@@ -50,7 +50,7 @@ const topSelling = [
   {
     id: 8,
     name: "Faded Skinny Jeans",
-    price: 210, originalPrice: 220, rating: 4.5, reviews: 37,
+    price: 210, rating: 4.5, reviews: 37,
     image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=700&auto=format&fit=crop&q=85",
   },
 ];
