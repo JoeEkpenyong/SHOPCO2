@@ -240,7 +240,7 @@ function ProductDetail() {
       </section>
 
       <section className="mt-16 sm:mt-24">
-        <div role="tablist" aria-label="Product information" className="grid grid-cols-3 border-b border-black/10 text-center">
+        <div role="tablist" aria-label="Product information" onKeyDown={(event) => { const tabs = Array.from(event.currentTarget.querySelectorAll('[role="tab"]')); const current = tabs.indexOf(document.activeElement); let next = current; if (event.key === "ArrowRight") next = (current + 1) % tabs.length; else if (event.key === "ArrowLeft") next = (current - 1 + tabs.length) % tabs.length; else if (event.key === "Home") next = 0; else if (event.key === "End") next = tabs.length - 1; else return; event.preventDefault(); tabs[next].focus(); tabs[next].click(); }} className="grid grid-cols-3 border-b border-black/10 text-center">
           {[
             { id: "details", label: "Product Details" },
             { id: "reviews", label: "Rating & Reviews" },
