@@ -167,21 +167,21 @@ function ProductDetail() {
       </nav>
 
       <section className="grid gap-8 lg:grid-cols-[1.08fr_0.92fr] lg:gap-10">
-        <div className="grid gap-3 sm:grid-cols-[112px_minmax(0,1fr)]">
-          <div className="order-2 grid grid-cols-3 gap-3 sm:order-1 sm:grid-cols-1">
+        <div className="grid items-stretch gap-3 sm:grid-cols-[104px_minmax(0,1fr)] sm:gap-3 lg:gap-4">
+          <div className="order-2 grid grid-cols-3 gap-3 sm:order-1 sm:grid-cols-1 sm:grid-rows-3 sm:gap-5">
             {gallery.map((image, index) => (
               <button
                 key={index}
                 type="button"
                 onClick={() => setActiveImage(image)}
                 aria-label={`Show product image ${index + 1}`}
-                className={`aspect-square overflow-hidden rounded-2xl bg-[#f0f0f0] p-2 transition sm:aspect-[3/4] ${activeImage === image && index === 0 ? "ring-2 ring-black" : "hover:ring-1 hover:ring-black/30"}`}
+                className={`aspect-square w-full overflow-hidden rounded-2xl bg-[#f0f0f0] p-2 transition sm:aspect-[3/4] sm:p-2.5 ${activeImage === image && index === 0 ? "ring-2 ring-black" : "hover:ring-1 hover:ring-black/30"}`}
               >
                 <img src={image} alt="" className="h-full w-full object-contain" />
               </button>
             ))}
           </div>
-          <div className="order-1 flex min-h-[390px] items-center justify-center overflow-hidden rounded-2xl bg-[#f0f0f0] p-5 sm:order-2 sm:min-h-[560px] sm:p-8">
+          <div className="order-1 flex aspect-[0.87/1] min-h-[390px] items-center justify-center overflow-hidden rounded-2xl bg-[#f0f0f0] p-5 sm:order-2 sm:min-h-[560px] sm:p-7 lg:p-8">
             <img src={activeImage} alt={product.name} className="h-full max-h-[620px] w-full object-contain" />
           </div>
         </div>
