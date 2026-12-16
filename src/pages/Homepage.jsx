@@ -5,25 +5,25 @@ const newArrivals = [
   {
     id: 1,
     name: "T-shirt with Tape Details",
-    price: 12000,
+    price: 120, rating: 4.5, reviews: 120,
     image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700&auto=format&fit=crop&q=85",
   },
   {
     id: 2,
     name: "Skinny Fit Jeans",
-    price: 28000,
+    price: 240, originalPrice: 260, discount: 8, rating: 4.5, reviews: 65,
     image: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=700&auto=format&fit=crop&q=85",
   },
   {
     id: 3,
     name: "Checkered Shirt",
-    price: 22000,
+    price: 180, rating: 4.5, reviews: 48,
     image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=700&auto=format&fit=crop&q=85",
   },
   {
     id: 4,
     name: "Sleeve Striped T-shirt",
-    price: 18000,
+    price: 130, originalPrice: 160, discount: 19, rating: 4.5, reviews: 55,
     image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700&auto=format&fit=crop&q=85",
   },
 ];
@@ -32,25 +32,25 @@ const topSelling = [
   {
     id: 5,
     name: "Vertical Striped Shirt",
-    price: 26000,
+    price: 212, originalPrice: 232, discount: 9, rating: 5.0, reviews: 45,
     image: "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=700&auto=format&fit=crop&q=85",
   },
   {
     id: 6,
     name: "Courage Graphic T-shirt",
-    price: 15000,
+    price: 145, rating: 4.0, reviews: 32,
     image: "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=700&auto=format&fit=crop&q=85",
   },
   {
     id: 7,
     name: "Loose Fit Bermuda Shorts",
-    price: 20000,
+    price: 80, rating: 3.5, reviews: 21,
     image: "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=700&auto=format&fit=crop&q=85",
   },
   {
     id: 8,
     name: "Faded Skinny Jeans",
-    price: 30000,
+    price: 210, originalPrice: 220, discount: 5, rating: 4.5, reviews: 37,
     image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=700&auto=format&fit=crop&q=85",
   },
 ];
