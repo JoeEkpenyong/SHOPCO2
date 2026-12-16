@@ -57,6 +57,9 @@ function PageMetadata() {
     setMeta("property", "og:site_name", "SHOP.CO");
     setMeta("property", "og:title", page.title);
     setMeta("property", "og:description", page.description);
+    setMeta("property", "og:url", window.location.origin + path);
+    setMeta("property", "og:image", window.location.origin + "/assets/images/b26fea69ccfd8aa5825862cdb9604a4fb4930464.jpg");
+    setMeta("name", "twitter:image", window.location.origin + "/assets/images/b26fea69ccfd8aa5825862cdb9604a4fb4930464.jpg");
     setMeta("name", "twitter:card", "summary_large_image");
     setMeta("name", "twitter:title", page.title);
     setMeta("name", "twitter:description", page.description);
