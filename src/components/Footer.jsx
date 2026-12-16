@@ -86,7 +86,7 @@ function Footer() {
               <span className="-mr-1 h-4 w-4 rounded-full bg-[#eb001b]" />
               <span className="h-4 w-4 rounded-full bg-[#f79e1b]/90" />
             </span>
-            <span className="cursor-pointer select-none flex h-8 min-w-[58px] items-center justify-center rounded-md border border-black/10 bg-white px-2 text-xs font-bold italic text-[#003087]">PayPal</span>
+            <span className="cursor-default select-none flex h-8 min-w-[58px] items-center justify-center rounded-md border border-black/10 bg-white px-2 text-xs font-bold italic text-[#003087]">PayPal</span>
             <span className="cursor-pointer select-none flex h-8 min-w-[58px] items-center justify-center rounded-md border border-black/10 bg-white px-2 text-xs font-semibold">Pay</span>
             <span className="flex h-8 min-w-[62px] items-center justify-center rounded-md border border-black/10 bg-white px-2"><img src="/assets/vectors/G Pay.svg" alt="Google Pay" className="h-3 w-auto" /></span>
           </div>
