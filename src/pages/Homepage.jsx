@@ -180,8 +180,22 @@ function Homepage() {
               alt="SHOP.CO homepage fashion hero"
               className="h-full w-full object-contain object-bottom"
             />
-            <span className="pointer-events-none absolute right-2 top-8 text-5xl font-light sm:right-6 sm:top-12 sm:text-7xl">✳</span>
-            <span className="pointer-events-none absolute left-2 top-1/2 text-3xl font-light sm:left-6 sm:text-5xl">✧</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 100 100"
+              className="pointer-events-none absolute right-3 top-8 h-12 w-12 text-black sm:right-7 sm:top-12 sm:h-20 sm:w-20"
+              fill="currentColor"
+            >
+              <path d="M50 0 59 35 85 15 65 41 100 50 65 59 85 85 59 65 50 100 41 65 15 85 35 59 0 50 35 41 15 15 41 35Z" />
+            </svg>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 100 100"
+              className="pointer-events-none absolute left-3 top-1/2 h-7 w-7 -translate-y-1/2 text-black sm:left-7 sm:h-11 sm:w-11"
+              fill="currentColor"
+            >
+              <path d="M50 0 61 39 100 50 61 61 50 100 39 61 0 50 39 39Z" />
+            </svg>
           </div>
         </div>
       </section>
