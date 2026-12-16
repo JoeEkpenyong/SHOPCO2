@@ -76,12 +76,12 @@ const dressStyles = [
   },
   {
     name: "Formal",
-    image: formalImage,
+    image: partyImage,
     className: "md:col-span-2",
   },
   {
     name: "Party",
-    image: partyImage,
+    image: formalImage,
     className: "md:col-span-2",
   },
   {
