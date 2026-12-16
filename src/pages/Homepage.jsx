@@ -178,7 +178,7 @@ function Homepage() {
             <img
               src={heroImage}
               alt="SHOP.CO homepage fashion hero"
-              className="h-full w-full object-cover object-center"
+              className="h-full w-full object-contain object-bottom"
             />
             <span className="pointer-events-none absolute right-2 top-8 text-5xl font-light sm:right-6 sm:top-12 sm:text-7xl">✳</span>
             <span className="pointer-events-none absolute left-2 top-1/2 text-3xl font-light sm:left-6 sm:text-5xl">✧</span>
