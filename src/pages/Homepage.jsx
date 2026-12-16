@@ -308,7 +308,7 @@ function Homepage() {
             STAY UP TO DATE ABOUT OUR LATEST OFFERS
           </h2>
 
-          <form className="flex w-full flex-col gap-3">
+          <form aria-label="Newsletter subscription" className="flex w-full flex-col gap-3">
             <label htmlFor="home-newsletter-email" className="sr-only">
               Enter your email address
             </label>
