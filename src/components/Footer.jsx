@@ -1,12 +1,12 @@
 function SocialIcon({ label, children }) {
   return (
-    <a
-      href="#"
+    <span
+      role="img"
       aria-label={label}
       className="flex h-9 w-9 items-center justify-center rounded-full border border-black/15 text-black transition hover:bg-black hover:text-white"
     >
       {children}
-    </a>
+    </span>
   );
 }
 
@@ -40,40 +40,40 @@ function Footer() {
           <div>
             <h3 className="mb-5 text-sm font-semibold uppercase tracking-[0.18em]">Company</h3>
             <ul className="space-y-4 text-sm text-black/60">
-              <li><a className="transition hover:text-black" href="#">About</a></li>
-              <li><a className="transition hover:text-black" href="#">Features</a></li>
-              <li><a className="transition hover:text-black" href="#">Works</a></li>
-              <li><a className="transition hover:text-black" href="#">Career</a></li>
+              <li><span>About</span></li>
+              <li><span>Features</span></li>
+              <li><span>Works</span></li>
+              <li><span>Career</span></li>
             </ul>
           </div>
 
           <div>
             <h3 className="mb-5 text-sm font-semibold uppercase tracking-[0.18em]">Help</h3>
             <ul className="space-y-4 text-sm text-black/60">
-              <li><a className="transition hover:text-black" href="#">Customer Support</a></li>
-              <li><a className="transition hover:text-black" href="#">Delivery Details</a></li>
-              <li><a className="transition hover:text-black" href="#">Terms &amp; Conditions</a></li>
-              <li><a className="transition hover:text-black" href="#">Privacy Policy</a></li>
+              <li><span>Customer Support</span></li>
+              <li><span>Delivery Details</span></li>
+              <li><span>Terms &amp; Conditions</span></li>
+              <li><span>Privacy Policy</span></li>
             </ul>
           </div>
 
           <div>
             <h3 className="mb-5 text-sm font-semibold uppercase tracking-[0.18em]">FAQ</h3>
             <ul className="space-y-4 text-sm text-black/60">
-              <li><a className="transition hover:text-black" href="#">Account</a></li>
-              <li><a className="transition hover:text-black" href="#">Manage Deliveries</a></li>
-              <li><a className="transition hover:text-black" href="#">Orders</a></li>
-              <li><a className="transition hover:text-black" href="#">Payments</a></li>
+              <li><span>Account</span></li>
+              <li><span>Manage Deliveries</span></li>
+              <li><span>Orders</span></li>
+              <li><span>Payments</span></li>
             </ul>
           </div>
 
           <div>
             <h3 className="mb-5 text-sm font-semibold uppercase tracking-[0.18em]">Resources</h3>
             <ul className="space-y-4 text-sm text-black/60">
-              <li><a className="transition hover:text-black" href="#">Free eBooks</a></li>
-              <li><a className="transition hover:text-black" href="#">Development Tutorial</a></li>
-              <li><a className="transition hover:text-black" href="#">How to - Blog</a></li>
-              <li><a className="transition hover:text-black" href="#">YouTube Playlist</a></li>
+              <li><span>Free eBooks</span></li>
+              <li><span>Development Tutorial</span></li>
+              <li><span>How to - Blog</span></li>
+              <li><span>YouTube Playlist</span></li>
             </ul>
           </div>
         </div>
