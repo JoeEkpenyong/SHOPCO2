@@ -6,7 +6,38 @@ const money = (amount) => `₦${amount.toLocaleString("en-NG")}`;
 function Cart() {
   const [items, setItems] = useState(() => {
     const saved = localStorage.getItem("shopco-cart");
-    return saved === null ? [] : JSON.parse(saved);
+    const existingItems = saved === null ? [] : JSON.parse(saved);
+    if (existingItems.length > 0) return existingItems;
+
+    return [
+      {
+        id: 1,
+        name: "Gradient Graphic T-shirt",
+        price: 14500,
+        image: "/assets/images/image 7.png",
+        size: "Large",
+        color: "White",
+        quantity: 1,
+      },
+      {
+        id: 5,
+        name: "Checkered Shirt",
+        price: 22000,
+        image: "/assets/images/image 7-1.png",
+        size: "Medium",
+        color: "Red",
+        quantity: 1,
+      },
+      {
+        id: 4,
+        name: "Skinny Fit Jeans",
+        price: 16000,
+        image: "/assets/images/image 10.png",
+        size: "Large",
+        color: "Blue",
+        quantity: 1,
+      },
+    ];
   });
   const [promo, setPromo] = useState("");
   const [discountApplied, setDiscountApplied] = useState(false);
