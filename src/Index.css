@@ -28,7 +28,6 @@ body {
 /* Anton gives headings a bold, condensed display style close to Integral CF. */
 h1,
 h2,
-h3,
 .font-display {
   font-family: "Anton", sans-serif;
   font-weight: 700;
