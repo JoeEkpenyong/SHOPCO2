@@ -184,7 +184,7 @@ function Homepage() {
             <img
               src={heroImage}
               alt="SHOP.CO homepage fashion hero"
-              className="h-[86%] w-[86%] max-w-[560px] object-contain object-bottom"
+              className="h-[115%] w-[115%] max-w-none object-contain object-bottom"
             />
             <img
               src="/assets/vectors/Vector (4).svg"
