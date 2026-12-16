@@ -11,7 +11,7 @@ const newArrivals = [
   {
     id: 2,
     name: "Skinny Fit Jeans",
-    price: 240, originalPrice: 260, discount: 8, rating: 4.5, reviews: 65,
+    price: 240, originalPrice: 260, discount: 20, rating: 3.5, reviews: 65,
     image: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=700&auto=format&fit=crop&q=85",
   },
   {
@@ -23,7 +23,7 @@ const newArrivals = [
   {
     id: 4,
     name: "Sleeve Striped T-shirt",
-    price: 130, originalPrice: 160, discount: 19, rating: 4.5, reviews: 55,
+    price: 130, originalPrice: 160, discount: 30, rating: 4.5, reviews: 55,
     image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700&auto=format&fit=crop&q=85",
   },
 ];
@@ -32,7 +32,7 @@ const topSelling = [
   {
     id: 5,
     name: "Vertical Striped Shirt",
-    price: 212, originalPrice: 232, discount: 9, rating: 5.0, reviews: 45,
+    price: 212, originalPrice: 232, discount: 20, rating: 5.0, reviews: 45,
     image: "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=700&auto=format&fit=crop&q=85",
   },
   {
@@ -50,7 +50,7 @@ const topSelling = [
   {
     id: 8,
     name: "Faded Skinny Jeans",
-    price: 210, originalPrice: 220, discount: 5, rating: 4.5, reviews: 37,
+    price: 210, originalPrice: 220, rating: 4.5, reviews: 37,
     image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=700&auto=format&fit=crop&q=85",
   },
 ];
