@@ -3,17 +3,17 @@ import { useSearchParams } from "react-router-dom";
 import ProductCard from "../components/ProductCard.jsx";
 
 const products = [
-  { id: 1, name: "Gradient Graphic T-shirt", price: 14500, originalPrice: 18000, discount: 19, currency: "₦", category: "Casual", rating: "4.5", image: "/assets/images/image 7.png", color: "White", sizes: ["Small", "Medium", "Large"], style: "T-shirts" },
-  { id: 2, name: "Polo with Tipping Details", price: 18000, originalPrice: 22000, discount: 18, currency: "₦", category: "Casual", rating: "4.7", image: "/assets/images/image 8.png", color: "Green", sizes: ["Medium", "Large", "XL"], style: "Polos" },
-  { id: 3, name: "Black Striped T-shirt", price: 24000, originalPrice: 30000, discount: 20, currency: "₦", category: "Casual", rating: "4.6", image: "/assets/images/image 9.png", color: "Black", sizes: ["Small", "Medium", "Large"], style: "T-shirts" },
-  { id: 4, name: "Skinny Fit Jeans", price: 16000, originalPrice: 20000, discount: 20, currency: "₦", category: "Casual", rating: "4.4", image: "/assets/images/image 10.png", color: "Blue", sizes: ["Small", "Medium", "XL"], style: "Jeans" },
-  { id: 5, name: "Checkered Shirt", price: 22000, originalPrice: 28000, discount: 21, currency: "₦", category: "Casual", rating: "4.8", image: "/assets/images/image 7-1.png", color: "Red", sizes: ["Medium", "Large", "XL"], style: "Shirts" },
-  { id: 6, name: "Sleeve Striped T-shirt", price: 35000, originalPrice: 42000, discount: 17, currency: "₦", category: "Casual", rating: "4.9", image: "/assets/images/image 8-1.png", color: "Orange", sizes: ["Small", "Medium", "Large"], style: "T-shirts" },
-  { id: 7, name: "Vertical Striped Shirt", price: 28000, originalPrice: 35000, discount: 20, currency: "₦", category: "Casual", rating: "4.5", image: "/assets/images/image 9-1.png", color: "Blue", sizes: ["Medium", "Large", "XL"], style: "Shirts" },
-  { id: 8, name: "Courage Graphic T-shirt", price: 32000, originalPrice: 40000, discount: 20, currency: "₦", category: "Casual", rating: "4.6", image: "/assets/images/image 10-1.png", color: "Black", sizes: ["Small", "Large", "XL"], style: "T-shirts" },
+  { id: 1, name: "Gradient Graphic T-shirt", price: 14500, originalPrice: 18000, discount: 19, currency: "$", category: "Casual", rating: "4.5", image: "/assets/images/image 7.png", color: "White", sizes: ["Small", "Medium", "Large"], style: "T-shirts" },
+  { id: 2, name: "Polo with Tipping Details", price: 18000, originalPrice: 22000, discount: 18, currency: "$", category: "Casual", rating: "4.7", image: "/assets/images/image 8.png", color: "Green", sizes: ["Medium", "Large", "XL"], style: "Polos" },
+  { id: 3, name: "Black Striped T-shirt", price: 24000, originalPrice: 30000, discount: 20, currency: "$", category: "Casual", rating: "4.6", image: "/assets/images/image 9.png", color: "Black", sizes: ["Small", "Medium", "Large"], style: "T-shirts" },
+  { id: 4, name: "Skinny Fit Jeans", price: 16000, originalPrice: 20000, discount: 20, currency: "$", category: "Casual", rating: "4.4", image: "/assets/images/image 10.png", color: "Blue", sizes: ["Small", "Medium", "XL"], style: "Jeans" },
+  { id: 5, name: "Checkered Shirt", price: 22000, originalPrice: 28000, discount: 21, currency: "$", category: "Casual", rating: "4.8", image: "/assets/images/image 7-1.png", color: "Red", sizes: ["Medium", "Large", "XL"], style: "Shirts" },
+  { id: 6, name: "Sleeve Striped T-shirt", price: 35000, originalPrice: 42000, discount: 17, currency: "$", category: "Casual", rating: "4.9", image: "/assets/images/image 8-1.png", color: "Orange", sizes: ["Small", "Medium", "Large"], style: "T-shirts" },
+  { id: 7, name: "Vertical Striped Shirt", price: 28000, originalPrice: 35000, discount: 20, currency: "$", category: "Casual", rating: "4.5", image: "/assets/images/image 9-1.png", color: "Blue", sizes: ["Medium", "Large", "XL"], style: "Shirts" },
+  { id: 8, name: "Courage Graphic T-shirt", price: 32000, originalPrice: 40000, discount: 20, currency: "$", category: "Casual", rating: "4.6", image: "/assets/images/image 10-1.png", color: "Black", sizes: ["Small", "Large", "XL"], style: "T-shirts" },
 ];
 
-const money = (amount) => `₦${amount.toLocaleString("en-NG")}`;
+const money = (amount) => `${amount.toLocaleString("en-US")}`;
 const colorOptions = [
   { name: "Green", value: "#00C12B" }, { name: "Red", value: "#F50606" },
   { name: "Yellow", value: "#F5DD06" }, { name: "Orange", value: "#F57906" },
@@ -83,7 +83,7 @@ function Category() {
           <div className="border-t border-black/10 py-5">
             <div className="mb-5 flex items-center justify-between"><SectionTitle>Price</SectionTitle><span className="text-xs text-black/50">{money(maxPrice)}</span></div>
             <input aria-label="Maximum price" type="range" min="10000" max="50000" step="1000" value={maxPrice} onChange={(event) => setMaxPrice(Number(event.target.value))} className="h-1.5 w-full cursor-pointer accent-black"/>
-            <div className="mt-3 flex justify-between text-xs text-black/50"><span>₦10,000</span><span>₦50,000</span></div>
+            <div className="mt-3 flex justify-between text-xs text-black/50"><span>$10,000</span><span>$50,000</span></div>
           </div>
 
           <div className="border-t border-black/10 py-5">
