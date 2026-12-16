@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import url("https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap");
 
 @font-face {
   font-family: "Integral CF";
@@ -59,7 +58,7 @@ html {
 
 body {
   margin: 0;
-  font-family: "Satoshi", sans-serif;
+  font-family: Arial, sans-serif;
   color: #000000;
   background-color: #ffffff;
 }
