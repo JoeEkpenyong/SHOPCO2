@@ -74,17 +74,10 @@ function Header() {
               </svg>
             </Link>
             <Link to="/cart" aria-label="Shopping cart" className="transition-opacity hover:opacity-60">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-6 w-6">
-                <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.5L21 8H6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                <circle cx="10" cy="20" r="1" fill="currentColor" />
-                <circle cx="18" cy="20" r="1" fill="currentColor" />
-              </svg>
+              <img src="/assets/vectors/Vector (6).svg" alt="" aria-hidden="true" className="h-6 w-6" />
             </Link>
             <Link to="/account" aria-label="My account" className="transition-opacity hover:opacity-60">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-6 w-6">
-                <circle cx="12" cy="8" r="3.5" stroke="currentColor" strokeWidth="1.8" />
-                <path d="M5 20c.8-3.1 3.3-5 7-5s6.2 1.9 7 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-              </svg>
+              <img src="/assets/vectors/Vector (7).svg" alt="" aria-hidden="true" className="h-6 w-6" />
             </Link>
           </div>
         </div>
