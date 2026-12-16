@@ -6,7 +6,7 @@ import Footer from "./components/Footer.jsx";
 
 import Homepage from "./pages/Homepage.jsx";
 import Category from "./pages/Category.jsx";
-import ProductDetail from "./pages/ProductDetail.jsx";
+import ProductDetail, { products } from "./pages/ProductDetail.jsx";
 import Cart from "./pages/Cart.jsx";
 
 function PageMetadata() {
@@ -14,6 +14,8 @@ function PageMetadata() {
 
   useEffect(() => {
     const path = location.pathname;
+    const productId = Number(path.split("/")[2]);
+    const product = path.startsWith("/product/") ? products.find((item) => item.id === productId) : null;
     const page = path === "/"
       ? {
           title: "SHOP.CO | Find Clothes That Match Your Style",
@@ -26,8 +28,8 @@ function PageMetadata() {
         }
       : path.startsWith("/product/")
       ? {
-          title: "Product Details | SHOP.CO",
-          description: "Explore product details, available sizes, colours, customer reviews and more at SHOP.CO."
+          title: product ? `${product.name} | SHOP.CO` : "Product Details | SHOP.CO",
+          description: product ? product.description : "Explore product details, available sizes, colours, customer reviews and more at SHOP.CO."
         }
       : path === "/cart"
       ? {
