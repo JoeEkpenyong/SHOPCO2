@@ -6,25 +6,25 @@ const newArrivals = [
     id: 1,
     name: "T-shirt with Tape Details",
     price: 120, rating: 4.5, reviews: 120,
-    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700&auto=format&fit=crop&q=85",
+    image: "/src/images/image 7.png",
   },
   {
     id: 2,
     name: "Skinny Fit Jeans",
     price: 240, originalPrice: 260, discount: 20, rating: 3.5, reviews: 65,
-    image: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=700&auto=format&fit=crop&q=85",
+    image: "/src/images/image 8.png",
   },
   {
     id: 3,
     name: "Checkered Shirt",
     price: 180, rating: 4.5, reviews: 48,
-    image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=700&auto=format&fit=crop&q=85",
+    image: "/src/images/image 9.png",
   },
   {
     id: 4,
     name: "Sleeve Striped T-shirt",
     price: 130, originalPrice: 160, discount: 30, rating: 4.5, reviews: 55,
-    image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700&auto=format&fit=crop&q=85",
+    image: "/src/images/image 10.png",
   },
 ];
 
@@ -33,47 +33,47 @@ const topSelling = [
     id: 5,
     name: "Vertical Striped Shirt",
     price: 212, originalPrice: 232, discount: 20, rating: 5.0, reviews: 45,
-    image: "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=700&auto=format&fit=crop&q=85",
+    image: "/src/images/image 7-1.png",
   },
   {
     id: 6,
     name: "Courage Graphic T-shirt",
     price: 145, rating: 4.0, reviews: 32,
-    image: "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=700&auto=format&fit=crop&q=85",
+    image: "/src/images/image 8-1.png",
   },
   {
     id: 7,
     name: "Loose Fit Bermuda Shorts",
     price: 80, rating: 3.5, reviews: 21,
-    image: "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=700&auto=format&fit=crop&q=85",
+    image: "/src/images/image 9-1.png",
   },
   {
     id: 8,
     name: "Faded Skinny Jeans",
     price: 210, rating: 4.5, reviews: 37,
-    image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=700&auto=format&fit=crop&q=85",
+    image: "/src/images/image 10-1.png",
   },
 ];
 
 const dressStyles = [
   {
     name: "Casual",
-    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&auto=format&fit=crop&q=85",
+    image: "/src/images/image 11.png",
     className: "md:col-span-1",
   },
   {
     name: "Formal",
-    image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=900&auto=format&fit=crop&q=85",
+    image: "/src/images/image 12.png",
     className: "md:col-span-2",
   },
   {
     name: "Party",
-    image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&auto=format&fit=crop&q=85",
+    image: "/src/images/image 13.png",
     className: "md:col-span-2",
   },
   {
     name: "Gym",
-    image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900&auto=format&fit=crop&q=85",
+    image: "/src/images/image 14.png",
     className: "md:col-span-1",
   },
 ];
@@ -163,8 +163,8 @@ function Homepage() {
 
           <div className="relative flex min-h-[360px] items-end justify-center sm:min-h-[520px]">
             <img
-              src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1100&auto=format&fit=crop&q=90"
-              alt="Fashion models wearing contemporary outfits"
+              src="/src/images/Homepage.jpg"
+              alt="SHOP.CO homepage fashion hero"
               className="h-[360px] w-full max-w-xl object-cover object-center sm:h-[520px]"
             />
             <span className="pointer-events-none absolute right-2 top-8 text-5xl font-light sm:right-6 sm:top-12 sm:text-7xl">✳</span>
