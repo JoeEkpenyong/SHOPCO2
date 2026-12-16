@@ -227,9 +227,9 @@ function ProductDetail() {
 
           <div className="mt-6 flex gap-3">
             <div className="flex h-14 shrink-0 items-center rounded-full bg-[#f0f0f0] px-4">
-              <button type="button" aria-label="Decrease quantity" onClick={() => setQuantity((value) => Math.max(1, value - 1))} className="px-2 text-2xl">−</button>
+              <button type="button" aria-label={`Decrease quantity of ${product.name}`} onClick={() => setQuantity((value) => Math.max(1, value - 1))} className="px-2 text-2xl">−</button>
               <output aria-live="polite" aria-label="Selected quantity" className="min-w-8 text-center text-sm font-medium">{quantity}</output>
-              <button type="button" aria-label="Increase quantity" onClick={() => setQuantity((value) => value + 1)} className="px-2 text-2xl">+</button>
+              <button type="button" aria-label={`Increase quantity of ${product.name}`} onClick={() => setQuantity((value) => value + 1)} className="px-2 text-2xl">+</button>
             </div>
             <button type="button" onClick={addToCart} className="h-14 flex-1 rounded-full bg-black px-5 text-sm font-semibold text-white transition hover:bg-black/80">
               {added ? "Added to Cart ✓" : "Add to Cart"}
