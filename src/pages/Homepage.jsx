@@ -11,6 +11,7 @@ const casualImage = "/assets/images/image 11.png";
 const formalImage = "/assets/images/image 12.png";
 const partyImage = "/assets/images/image 13.png";
 const gymImage = "/assets/images/image 14.png";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import ProductCard from "../components/ProductCard";
 
@@ -138,6 +139,11 @@ function ProductSection({ title, products }) {
 }
 
 function Homepage() {
+  const [testimonialOffset, setTestimonialOffset] = useState(0);
+  const visibleTestimonials = testimonials.map((_, index) =>
+    testimonials[(index + testimonialOffset) % testimonials.length]
+  );
+
   return (
     <main className="overflow-hidden bg-white text-black">
       {/* Hero */}
@@ -239,9 +245,49 @@ function Homepage() {
       {/* Testimonials */}
       <section className="px-5 py-14 sm:px-8 md:py-20">
         <div className="mx-auto max-w-7xl">
-          <SectionHeading>OUR HAPPY CUSTOMERS</SectionHeading>
+          <div className="flex items-center justify-between gap-4">
+            <h2 className="text-3xl font-black tracking-tight sm:text-4xl md:text-5xl">
+              OUR HAPPY CUSTOMERS
+            </h2>
+            <div className="flex shrink-0 items-center gap-3">
+              <button
+                type="button"
+                onClick={() =>
+                  setTestimonialOffset((current) =>
+                    (current - 1 + testimonials.length) % testimonials.length
+                  )
+                }
+                aria-label="Previous customer testimonials"
+                className="flex h-10 w-10 items-center justify-center rounded-full transition hover:bg-black/5"
+              >
+                <img
+                  src="/assets/vectors/Vector (17).svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="h-5 w-5"
+                />
+              </button>
+              <button
+                type="button"
+                onClick={() =>
+                  setTestimonialOffset((current) =>
+                    (current + 1) % testimonials.length
+                  )
+                }
+                aria-label="Next customer testimonials"
+                className="flex h-10 w-10 items-center justify-center rounded-full transition hover:bg-black/5"
+              >
+                <img
+                  src="/assets/vectors/Vector (18).svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="h-5 w-5"
+                />
+              </button>
+            </div>
+          </div>
           <div className="mt-10 grid gap-5 md:grid-cols-3">
-            {testimonials.map((testimonial) => (
+            {visibleTestimonials.map((testimonial) => (
               <article key={testimonial.name} className="rounded-2xl border border-black/10 p-6 sm:p-8">
                 <div className="text-lg tracking-[0.15em] text-amber-500" aria-label="5 out of 5 stars">★★★★★</div>
                 <div className="mt-3 flex items-center gap-2">
