@@ -116,7 +116,7 @@ function Category() {
               <span aria-live="polite" aria-atomic="true" className="hidden sm:inline">Showing {filteredProducts.length} of {products.length} Products</span>
               <span className="sm:hidden">{filteredProducts.length} Products</span>
               <label className="flex items-center gap-1.5">Sort by:
-                <select value={sort} onChange={(event) => setSort(event.target.value)} className="max-w-[130px] bg-transparent font-medium text-black outline-none">
+                <select aria-label="Sort products" value={sort} onChange={(event) => setSort(event.target.value)} className="max-w-[130px] bg-transparent font-medium text-black outline-none">
                   <option value="popular">Most Popular</option><option value="price-low">Price: Low to High</option><option value="price-high">Price: High to Low</option><option value="rating">Top Rated</option>
                 </select>
               </label>
