@@ -1,5 +1,30 @@
 import { Link } from "react-router-dom";
 
+function ShopLink({ mobile = false }) {
+  return (
+    <Link
+      to="/shop"
+      className={`inline-flex items-center gap-1.5 transition-colors hover:text-gray-500 ${mobile ? "" : ""}`}
+    >
+      Shop
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 16 16"
+        fill="none"
+        className="h-3.5 w-3.5"
+      >
+        <path
+          d="m4 6 4 4 4-4"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </Link>
+  );
+}
+
 function Header() {
   return (
     <>
@@ -17,36 +42,20 @@ function Header() {
           </Link>
 
           <nav className="hidden shrink-0 items-center gap-6 text-sm text-black lg:flex xl:gap-8">
-            <Link to="/shop" className="transition-colors hover:text-gray-500">
-              Shop
-            </Link>
-            <Link
-              to="/shop?category=sale"
-              className="transition-colors hover:text-gray-500"
-            >
+            <ShopLink />
+            <Link to="/shop?category=sale" className="transition-colors hover:text-gray-500">
               On Sale
             </Link>
-            <Link
-              to="/shop?sort=newest"
-              className="transition-colors hover:text-gray-500"
-            >
+            <Link to="/shop?sort=newest" className="transition-colors hover:text-gray-500">
               New Arrivals
             </Link>
-            <Link
-              to="/shop?category=brands"
-              className="transition-colors hover:text-gray-500"
-            >
+            <Link to="/shop?category=brands" className="transition-colors hover:text-gray-500">
               Brands
             </Link>
           </nav>
 
           <label className="hidden min-w-0 flex-1 items-center gap-3 rounded-full bg-[#F0F0F0] px-4 py-3 lg:flex">
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              className="h-5 w-5 shrink-0 text-gray-500"
-            >
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5 shrink-0 text-gray-500">
               <circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="1.8" />
               <path d="m16 16 4 4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
             </svg>
@@ -58,11 +67,7 @@ function Header() {
           </label>
 
           <div className="ml-auto flex shrink-0 items-center gap-4 text-black">
-            <Link
-              to="/shop"
-              aria-label="Search products"
-              className="lg:hidden"
-            >
+            <Link to="/shop" aria-label="Search products" className="lg:hidden">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-6 w-6">
                 <circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="1.8" />
                 <path d="m16 16 4 4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
@@ -85,7 +90,7 @@ function Header() {
         </div>
 
         <nav className="mx-auto mt-4 flex max-w-7xl items-center justify-center gap-6 text-sm text-black lg:hidden">
-          <Link to="/shop" className="hover:text-gray-500">Shop</Link>
+          <ShopLink mobile />
           <Link to="/shop?category=sale" className="hover:text-gray-500">On Sale</Link>
           <Link to="/shop?sort=newest" className="hover:text-gray-500">New Arrivals</Link>
           <Link to="/shop?category=brands" className="hover:text-gray-500">Brands</Link>
