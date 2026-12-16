@@ -126,7 +126,7 @@ const reviews = [
   },
 ];
 
-const money = (amount) => `${amount.toLocaleString("en-US")}`;
+const money = (amount) => "$" + amount.toLocaleString("en-US");
 
 function ProductDetail() {
   const { id } = useParams();
