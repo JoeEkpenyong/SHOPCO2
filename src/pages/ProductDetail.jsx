@@ -135,6 +135,7 @@ function ProductDetail() {
   const [size, setSize] = useState("Large");
   const [color, setColor] = useState(product.color);
   const [activeImage, setActiveImage] = useState(product.image);
+  const [activeImageIndex, setActiveImageIndex] = useState(0);
   const [activeTab, setActiveTab] = useState("reviews");
   const [showAllReviews, setShowAllReviews] = useState(false);
   const [added, setAdded] = useState(false);
@@ -173,9 +174,9 @@ function ProductDetail() {
               <button
                 key={index}
                 type="button"
-                onClick={() => setActiveImage(image)}
+                onClick={() => { setActiveImage(image); setActiveImageIndex(index); }}
                 aria-label={`Show product image ${index + 1}`}
-                className={`aspect-square w-full overflow-hidden rounded-2xl bg-[#f0f0f0] p-2 transition sm:aspect-[3/4] sm:p-2.5 ${activeImage === image && index === 0 ? "ring-2 ring-black" : "hover:ring-1 hover:ring-black/30"}`}
+                className={`aspect-square w-full overflow-hidden rounded-2xl bg-[#f0f0f0] p-2 transition sm:aspect-[3/4] sm:p-2.5 ${activeImageIndex === index ? "ring-2 ring-black" : "hover:ring-1 hover:ring-black/30"}`}
               >
                 <img src={image} alt="" className="h-full w-full object-contain" />
               </button>
@@ -290,13 +291,31 @@ function ProductDetail() {
         )}
       </section>
 
-      <section className="mt-10 sm:mt-14">
+      <section className="mt-16 border-t border-black/10 pt-12 sm:mt-20 sm:pt-16">
         <h2 className="mb-8 text-center font-display text-3xl uppercase sm:text-4xl">You Might Also Like</h2>
         <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
           {products.filter((item) => item.id !== product.id).slice(0, 4).map((item) => (
             <ProductCard key={item.id} product={{ ...item, currency: "₦", originalPrice: item.oldPrice, discount: item.oldPrice ? Math.round((1 - item.price / item.oldPrice) * 100) : 0 }} />
           ))}
         </div>
+      </section>
+
+      <section className="relative z-10 mt-16 grid gap-6 rounded-[20px] bg-black px-6 py-8 text-white sm:mt-20 sm:grid-cols-2 sm:items-center sm:px-12 sm:py-10">
+        <h2 className="font-display text-3xl uppercase leading-tight sm:text-4xl">
+          STAY UP TO DATE ABOUT OUR LATEST OFFERS
+        </h2>
+        <form className="flex flex-col gap-3" onSubmit={(event) => event.preventDefault()}>
+          <label className="flex h-12 items-center gap-3 rounded-full bg-white px-4 text-black">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5 shrink-0 text-black/40">
+              <path d="M4 6h16v12H4z" stroke="currentColor" strokeWidth="1.6" />
+              <path d="m5 7 7 6 7-6" stroke="currentColor" strokeWidth="1.6" />
+            </svg>
+            <input type="email" required placeholder="Enter your email address" className="min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-black/40" />
+          </label>
+          <button type="submit" className="h-12 rounded-full bg-white px-5 text-sm font-semibold text-black transition hover:bg-white/85">
+            Subscribe to Newsletter
+          </button>
+        </form>
       </section>
     </main>
   );
